@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">lab6_1</string>
+    <string name="app_title">Калькулятор чаевых</string>
+    <string name="bill_amount">Сумма счёта</string>
+    <string name="tip_percent">Процент чаевых</string>
+    <string name="round_up">Округлить чаевые?</string>
+    <string name="tip_amount">Сумма чаевых: %1$s</string>
+</resources>
