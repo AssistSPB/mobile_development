@@ -1,0 +1,5 @@
+com.example.lab6_1.test.app-updated_navigation_xml-0 C:\KemSU\kotlin\lab6_1\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.lab6_1.test.app-packageDebugAndroidTestResources-1 C:\KemSU\kotlin\lab6_1\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.example.lab6_1.test.app-packageDebugAndroidTestResources-2 C:\KemSU\kotlin\lab6_1\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.example.lab6_1.test.app-debugAndroidTest-3 C:\KemSU\kotlin\lab6_1\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+gradleHome-0 C:\Users\AssistSPB\.gradle
