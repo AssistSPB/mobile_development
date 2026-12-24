@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Рик и Морти</string>
+    <string name="characters_title">Персонажи</string>
+    <string name="character_title">Персонаж</string>
+    <string name="back_button">Назад</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error">Не удалось загрузить данные</string>
+    <string name="retry">Повторить</string>
+    <string name="status">Статус</string>
+    <string name="species">Вид</string>
+    <string name="type">Тип</string>
+    <string name="gender">Пол</string>
+    <string name="origin">Происхождение</string>
+    <string name="location">Местоположение</string>
+    <string name="episodes_title">Серии, в которых появлялся</string>
+    <string name="episodes_count">Серий: %d</string>
+</resources>
