@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="search_title">Погода</string>
+    <string name="favorites_title">Избранные города</string>
+    <string name="forecast_title">Прогноз</string>
+    <string name="search_hint">Название города</string>
+    <string name="search_action">Найти</string>
+    <string name="back_button">Назад</string>
+    <string name="favorites_button">Избранное</string>
+    <string name="search_button">Поиск</string>
+    <string name="my_location">Моё местоположение</string>
+    <string name="detect_city">Определить мой город</string>
+    <string name="locating">Определяем город…</string>
+    <string name="location_denied">Разрешите доступ к местоположению, чтобы определить город автоматически</string>
+    <string name="location_unavailable">Не удалось определить местоположение</string>
+    <string name="saved_cities">Сохранённые города</string>
+    <string name="search_results">Результаты поиска</string>
+    <string name="add_favorite">Добавить в избранное</string>
+    <string name="remove_favorite">Убрать из избранного</string>
+    <string name="refresh">Обновить</string>
+    <string name="retry">Повторить</string>
+    <string name="loading">Загрузка…</string>
+    <string name="empty_search">Введите название города или определите местоположение</string>
+    <string name="empty_cities">Города не найдены</string>
+    <string name="empty_favorites">Избранных городов пока нет\nНажмите на сердечко рядом с городом</string>
+    <string name="error_network">Не удалось загрузить данные. Проверьте подключение к сети</string>
+    <string name="offline_cached">Нет сети — показаны сохранённые данные</string>
+    <string name="humidity">Влажность</string>
+    <string name="wind">Ветер</string>
+    <string name="forecast_days">Прогноз на 7 дней</string>
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="updated_at">Обновлено: %s</string>
+</resources>
