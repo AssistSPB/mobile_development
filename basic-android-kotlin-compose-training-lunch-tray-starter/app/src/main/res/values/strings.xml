@@ -1,0 +1,137 @@
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Вкусно и точка</string>
+    <string name="back_button">Назад</string>
+    <string name="cancel">Отмена</string>
+    <string name="choose_accompaniment">Выберите дополнение</string>
+    <string name="choose_entree">Выберите основное блюдо</string>
+    <string name="choose_side_dish">Выберите гарнир</string>
+    <string name="next">Далее</string>
+    <string name="order_checkout">Оформление заказа</string>
+    <string name="start_order">Начать заказ</string>
+    <string name="order_summary">Сводка заказа</string>
+    <string name="subtotal">Без налога: %s</string>
+    <string name="tax">Налог: %s</string>
+    <string name="total">Итого: %s</string>
+    <string name="submit">Отправить</string>
+    <string name="open_my_city">Места города</string>
+    <string name="open_lunch_tray">Вкусно и точка</string>
+
+    <string name="mycity_app_name">Мой город</string>
+    <string name="mycity_home_title">Мой город</string>
+    <string name="mycity_home_subtitle">Интересные места города</string>
+    <string name="mycity_categories">Категории</string>
+    <string name="mycity_back_button">Назад</string>
+    <string name="mycity_address">Адрес</string>
+    <string name="mycity_hours">Часы работы</string>
+    <string name="mycity_about">О месте</string>
+    <string name="mycity_choose_place">Выберите место из списка, чтобы посмотреть подробности</string>
+    <string name="mycity_navigation_bar">Нижняя навигация</string>
+    <string name="mycity_navigation_rail">Навигационная панель</string>
+    <string name="mycity_navigation_drawer">Навигационное меню</string>
+    <string name="mycity_category_restaurants">Рестораны</string>
+    <string name="mycity_category_parks">Парки</string>
+    <string name="mycity_category_cafes">Кофейни</string>
+    <string name="mycity_category_cinemas">Кинотеатры</string>
+    <string name="mycity_category_malls">Торговые центры</string>
+
+    <string name="place_rest_1_name">Северная кухня</string>
+    <string name="place_rest_1_description">Авторская кухня с сезонным меню и уютным залом в центре города.</string>
+    <string name="place_rest_1_address">ул. Рубинштейна, 12</string>
+    <string name="place_rest_1_hours">Ежедневно 12:00–23:00</string>
+    <string name="place_rest_2_name">Дом пельменей</string>
+    <string name="place_rest_2_description">Традиционные пельмени ручной лепки и домашние супы в историческом здании.</string>
+    <string name="place_rest_2_address">Невский пр., 48</string>
+    <string name="place_rest_2_hours">Ежедневно 10:00–22:00</string>
+    <string name="place_rest_3_name">Терраса на Фонтанке</string>
+    <string name="place_rest_3_description">Панорамная терраса с видом на реку, европейская кухня и живая музыка по вечерам.</string>
+    <string name="place_rest_3_address">наб. р. Фонтанки, 25</string>
+    <string name="place_rest_3_hours">Ежедневно 11:00–23:30</string>
+    <string name="place_rest_4_name">Гриль и вино</string>
+    <string name="place_rest_4_description">Мясные блюда на гриле, большая винная карта и открытая кухня.</string>
+    <string name="place_rest_4_address">ул. Думская, 5</string>
+    <string name="place_rest_4_hours">Ежедневно 12:00–00:00</string>
+
+    <string name="place_park_1_name">Летний сад</string>
+    <string name="place_park_1_description">Исторический парк с аллеями, скульптурами и видом на Неву.</string>
+    <string name="place_park_1_address">наб. р. Невы, 2</string>
+    <string name="place_park_1_hours">Ежедневно 10:00–22:00</string>
+    <string name="place_park_2_name">Михайловский сад</string>
+    <string name="place_park_2_description">Тихий сад с прудами, многовековыми деревьями и смотровыми площадками.</string>
+    <string name="place_park_2_address">ул. Садовая, 19</string>
+    <string name="place_park_2_hours">Ежедневно 10:00–22:00</string>
+    <string name="place_park_3_name">Екатерингофский парк</string>
+    <string name="place_park_3_description">Просторный парк для прогулок и велопрогулок у воды, с детскими площадками.</string>
+    <string name="place_park_3_address">Лиговский пр., 120</string>
+    <string name="place_park_3_hours">Круглосуточно</string>
+    <string name="place_park_4_name">Парк 300-летия</string>
+    <string name="place_park_4_description">Современный парк у залива с велодорожками, спортивными зонами и амфитеатром.</string>
+    <string name="place_park_4_address">пр. Северный, 14</string>
+    <string name="place_park_4_hours">Круглосуточно</string>
+
+    <string name="place_cafe_1_name">Кофе на Мойке</string>
+    <string name="place_cafe_1_description">Спешелти-кофе, собственная обжарка и десерты у окна с видом на канал.</string>
+    <string name="place_cafe_1_address">наб. р. Мойки, 36</string>
+    <string name="place_cafe_1_hours">Ежедневно 08:00–22:00</string>
+    <string name="place_cafe_2_name">Утро на Петроградской</string>
+    <string name="place_cafe_2_description">Уютная кофейня для завтраков: свежая выпечка, фильтр-кофе и спокойная атмосфера.</string>
+    <string name="place_cafe_2_address">Большой пр. П.С., 44</string>
+    <string name="place_cafe_2_hours">Ежедневно 07:30–21:00</string>
+    <string name="place_cafe_3_name">Кофейня у Канала</string>
+    <string name="place_cafe_3_description">Небольшое заведение с винтажным интерьером, арабика и домашние пироги.</string>
+    <string name="place_cafe_3_address">наб. р. Фонтанки, 78</string>
+    <string name="place_cafe_3_hours">Ежедневно 09:00–22:00</string>
+    <string name="place_cafe_4_name">Сладкая пауза</string>
+    <string name="place_cafe_4_description">Кофейня-кондитерская с авторскими тортами, лимонадами и мягкими креслами.</string>
+    <string name="place_cafe_4_address">ул. Марата, 18</string>
+    <string name="place_cafe_4_hours">Ежедневно 09:00–21:00</string>
+
+    <string name="place_cinema_1_name">Аврора</string>
+    <string name="place_cinema_1_description">Исторический кинотеатр с большим залом, премьерами и ретро-показами.</string>
+    <string name="place_cinema_1_address">пр. Ленина, 1</string>
+    <string name="place_cinema_1_hours">Ежедневно 10:00–02:00</string>
+    <string name="place_cinema_2_name">Колизей</string>
+    <string name="place_cinema_2_description">Арт-хаус и фестивальные фильмы в камерном зале с отличным звуком.</string>
+    <string name="place_cinema_2_address">ул. Чайковского, 16</string>
+    <string name="place_cinema_2_hours">Ежедневно 10:00–01:00</string>
+    <string name="place_cinema_3_name">Пионер</string>
+    <string name="place_cinema_3_description">Современные залы с объёмным звуком, удобные кресла и уютное фойе.</string>
+    <string name="place_cinema_3_address">Кузнечный пер., 5</string>
+    <string name="place_cinema_3_hours">Ежедневно 10:00–23:00</string>
+    <string name="place_cinema_4_name">Хайлайт</string>
+    <string name="place_cinema_4_description">Многозальный кинотеатр с большим экраном и семейными сеансами.</string>
+    <string name="place_cinema_4_address">пр. Энгельса, 124</string>
+    <string name="place_cinema_4_hours">Ежедневно 10:00–02:00</string>
+
+    <string name="place_mall_1_name">Галерея</string>
+    <string name="place_mall_1_description">Крупный торговый центр с бутиками, фудкортом и кинотеатром.</string>
+    <string name="place_mall_1_address">Лиговский пр., 30А</string>
+    <string name="place_mall_1_hours">Ежедневно 10:00–23:00</string>
+    <string name="place_mall_2_name">Европолис</string>
+    <string name="place_mall_2_description">Семейный торговый центр с магазинами, развлечениями и детской зоной.</string>
+    <string name="place_mall_2_address">Полюстровский пр., 84</string>
+    <string name="place_mall_2_hours">Ежедневно 10:00–23:00</string>
+    <string name="place_mall_3_name">Мега Дыбенко</string>
+    <string name="place_mall_3_description">Большой торговый центр с гипермаркетом, ресторанами, кинотеатром и детскими развлечениями.</string>
+    <string name="place_mall_3_address">пр. Мурманский, 20</string>
+    <string name="place_mall_3_hours">Ежедневно 10:00–23:00</string>
+    <string name="place_mall_4_name">Пассаж</string>
+    <string name="place_mall_4_description">Исторический пассаж под стеклянным куполом с галереями, кафе и сувенирными лавками.</string>
+    <string name="place_mall_4_address">Невский пр., 46</string>
+    <string name="place_mall_4_hours">Ежедневно 10:00–22:00</string>
+
+</resources>
