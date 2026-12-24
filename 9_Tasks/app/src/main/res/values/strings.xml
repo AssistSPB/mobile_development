@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Задачи</string>
+    <string name="back_button">Назад</string>
+    <string name="add_task">Новая задача</string>
+    <string name="edit_task">Редактировать задачу</string>
+    <string name="task_details">Детали задачи</string>
+    <string name="title">Название</string>
+    <string name="description">Описание</string>
+    <string name="date">Дата</string>
+    <string name="time">Время</string>
+    <string name="choose_date">Выбрать дату</string>
+    <string name="choose_time">Выбрать время</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="all_dates">Все даты</string>
+    <string name="sort">Сортировка</string>
+    <string name="sort_date_asc">По дате (возрастание)</string>
+    <string name="sort_date_desc">По дате (убывание)</string>
+    <string name="sort_title_asc">По алфавиту (А–Я)</string>
+    <string name="sort_title_desc">По алфавиту (Я–А)</string>
+    <string name="loading">Загрузка…</string>
+    <string name="no_tasks">На выбранную дату задач нет</string>
+    <string name="tasks_for_date">Задачи на %s</string>
+</resources>
